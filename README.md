@@ -1,53 +1,26 @@
-# Olá, eu sou Erick Lima 👋
+# Olá, eu sou Erick Lima
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha carreira na área de desenvolvimento de software, com foco principalmente em **PHP e bancos de dados**.
+Em fase de conclusão do curso de **Análise e Desenvolvimento de Sistemas** (previsão para fevereiro de 2027). Uso este perfil como um espaço para organizar estudos, experimentos e projetos próprios enquanto exploro meus próximos passos na área de tecnologia.
 
-Atualmente estou aprofundando meus conhecimentos em desenvolvimento backend, arquitetura de aplicações, regras de negócio e desenvolvimento de sistemas web.
+## Sobre mim
 
-## 🚀 Sobre mim
+- Atuo hoje com **implantação de sistemas, suporte técnico, regras de negócio e qualidade (QA)** em um sistema de gestão hoteleira, envolvendo integrações fiscais e bancárias.
+- Tenho experiência prática com desenvolvimento web e continuo estudando programação e fundamentos da área no meu ritmo.
+- Os códigos do trabalho são proprietários, então aqui ficam apenas projetos pessoais e exercícios de estudo.
 
-- 💻 Foco atual: **PHP e desenvolvimento backend**
-- 🗄️ Interesse em **bancos de dados e SQL**
-- 🌐 Desenvolvimento de aplicações web
-- 🧩 Interesse em arquitetura, regras de negócio e APIs
-- 📚 Estudante de Análise e Desenvolvimento de Sistemas
-- 🚀 Desenvolvendo projetos próprios para aplicar e aprofundar meus conhecimentos
+## Tecnologias que já utilizei ou estudei
 
-## 🛠️ Tecnologias
+- **Web e banco de dados:** PHP, SQL/MySQL, Angular, TypeScript, JavaScript, HTML, CSS, APIs REST
+- **Ferramentas:** Git, GitHub, Docker
 
-### Principal foco
-- PHP · SQL/MySQL
-- Angular · TypeScript
-- APIs REST / integrações (fiscais e bancárias)
+## Projeto em destaque
 
-### Também tenho experiência/estudo em
-- JavaScript
-- HTML
-- CSS
-- Java
-- C
-- Dart
-- Flutter
-- Git
-- GitHub
-- Docker
+### [Direito Líquido](https://direitoliquido.com.br)
 
-## 📌 Projeto em destaque
+Plataforma própria de ferramentas trabalhistas online. A primeira ferramenta publicada é uma **calculadora de rescisão trabalhista**, com diferentes modalidades de desligamento, cálculo de verbas, geração de PDF e estrutura voltada para SEO.
 
-### Direito Líquido
+> O código-fonte é privado por se tratar de um produto próprio em desenvolvimento.
 
-Projeto próprio de uma plataforma de ferramentas trabalhistas online.
+## Contato
 
-A primeira ferramenta desenvolvida é uma **calculadora de rescisão trabalhista**, com diferentes modalidades de desligamento, cálculo de verbas, geração de PDF e estrutura voltada para SEO.
-
-🌐 [direitoliquido.com.br](https://direitoliquido.com.br/)
-
-> O projeto possui código-fonte privado por se tratar de um produto próprio em desenvolvimento.
-
-## 🎯 Atualmente
-
-Atuo profissionalmente no desenvolvimento full-stack de um sistema de gestão hoteleira (módulo de Faturamento e Cobrança), com integrações fiscais e bancárias, código proprietário do cliente, por isso não está neste GitHub. Aqui documento meus projetos pessoais e estudos.
-
-## 📫 Contato
-
-[LinkedIn](https://www.linkedin.com/in/erick-lima-0ab586283/)
+- [LinkedIn](https://www.linkedin.com/in/ericklima05)
